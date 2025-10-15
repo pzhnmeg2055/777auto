@@ -12,7 +12,7 @@ const logging = {
   debug: (msg) => console.log(`[DEBUG] ${new Date().toISOString()} - ${msg}`)
 };
 
-const BOT_TOKEN = "7724287416:AAESOBhPmQbno9hRYFSUEXtyBDjp0un5JHs";
+const BOT_TOKEN = "8198096706:AAFDA7AGJiTes1c7YWEm-qt9vYpfIAqgsvk";
 const BASE_URL = "https://api.bigwinqaz.com/api/webapi/";
 const IGNORE_SSL = true;
 const WIN_LOSE_CHECK_INTERVAL = 2;
